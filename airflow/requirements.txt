@@ -1,0 +1,34 @@
+# Core Data Science
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Time-Series Forecasting
+prophet>=1.1.4
+statsmodels>=0.14.0
+lightgbm>=4.0.0
+scikit-learn>=1.3.0
+
+# Optimization
+cvxpy>=1.3.0
+cvxopt>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Database & SQL
+# Note: SQLAlchemy 2.x has compatibility issues with Airflow 3.1's flask-sqlalchemy
+# Using 1.4.x for compatibility
+sqlalchemy>=1.4.0,<2.0.0
+psycopg2-binary>=2.9.0
+
+# Workflow Orchestration
+apache-airflow>=2.7.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+tqdm>=4.65.0
+

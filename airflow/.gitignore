@@ -1,0 +1,16 @@
+# Airflow
+logs/
+*.log
+*.pyc
+__pycache__/
+.env
+.airflowignore
+
+# Data
+data/
+models/
+
+# IDE
+.vscode/
+.idea/
+

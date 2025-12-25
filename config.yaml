@@ -1,0 +1,55 @@
+# Ad Campaign Optimizer Configuration
+
+# Campaign Channels
+channels:
+  youtube:
+    min_daily_spend: 100
+    max_daily_spend: 5000
+    base_roas: 2.5
+    volatility: 0.15
+    diminishing_returns_factor: 0.70  # At max spend, ROAS is 70% of base
+  meta:
+    min_daily_spend: 150
+    max_daily_spend: 6000
+    base_roas: 3.0
+    volatility: 0.12
+    diminishing_returns_factor: 0.75  # At max spend, ROAS is 75% of base
+  display:
+    min_daily_spend: 50
+    max_daily_spend: 3000
+    base_roas: 2.0
+    volatility: 0.20
+    diminishing_returns_factor: 0.65  # At max spend, ROAS is 65% of base
+
+# Optimization Constraints
+optimization:
+  total_daily_budget: 10000
+  min_channel_allocation_pct: 0.05  # 5% minimum per channel
+  max_channel_allocation_pct: 0.60  # 60% maximum per channel
+  target_roas: 2.5
+  diminishing_returns_factor: 0.95  # Each additional dollar is 5% less effective
+
+# Forecasting
+forecasting:
+  forecast_horizon_days: 7
+  train_test_split: 0.8
+  prophet:
+    seasonality_mode: 'multiplicative'
+    yearly_seasonality: false
+    weekly_seasonality: true
+    daily_seasonality: false
+  lightgbm:
+    n_estimators: 100
+    learning_rate: 0.05
+    max_depth: 5
+
+# Database
+database:
+  type: sqlite  # Change to postgresql for production
+  path: data/campaigns.db
+
+# Batch Inference
+batch_inference:
+  schedule: "0 2 * * *"  # Daily at 2 AM
+  output_path: "data/predictions"
+
