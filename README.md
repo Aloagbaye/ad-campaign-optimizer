@@ -108,14 +108,11 @@ python scripts/initialize_database.py
 | Phase | Scope | Status |
 |---|---|---|
 | 1 | Setup, data generation, database | Complete |
-| 2 | Time-series forecasting models | In Progress |
-| 3 | Budget optimization engine | Planned |
-| 4 | Visualization dashboard | Planned |
-| 5 | Production pipeline & orchestration | Planned |
+| 2 | Time-series forecasting models | Complete |
+| 3 | Budget optimization engine | Complete |
+| 4 | Visualization dashboard | Complete |
+| 5 | Production pipeline & orchestration | Complete |
 | 6 | Cloud deployment, A/B testing API | Planned |
-
-See [PROJECT_OUTLINE.md](PROJECT_OUTLINE.md) for the full roadmap.
-
 ---
 
 ## License
